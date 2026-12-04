@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.db
+admin_credentials.txt
+app/static/uploads/*
+.pytest_cache/
